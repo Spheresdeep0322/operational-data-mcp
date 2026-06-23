@@ -1,0 +1,51 @@
+[
+  {
+    "asset_id": "LINE-A-FILLER",
+    "start": "2026-06-02T02:00:00Z",
+    "minutes": 90,
+    "cause_code": "CIP_WASHDOWN",
+    "note": "Scheduled clean-in-place"
+  },
+  {
+    "asset_id": "LINE-A-LIDDER",
+    "start": "2026-06-02T02:00:00Z",
+    "minutes": 90,
+    "cause_code": "CIP_WASHDOWN",
+    "note": "Scheduled clean-in-place"
+  },
+  {
+    "asset_id": "LINE-A-FILLER",
+    "start": "2026-06-02T18:00:00Z",
+    "minutes": 45,
+    "cause_code": "CHANGEOVER",
+    "note": "Vanilla -> chocolate"
+  },
+  {
+    "asset_id": "LINE-A-LIDDER",
+    "start": "2026-06-02T18:00:00Z",
+    "minutes": 45,
+    "cause_code": "CHANGEOVER",
+    "note": "Vanilla -> chocolate"
+  },
+  {
+    "asset_id": "LINE-A-LIDDER",
+    "start": "2026-06-03T14:30:00Z",
+    "minutes": 22,
+    "cause_code": "JAM",
+    "note": "Lid feeder jam"
+  },
+  {
+    "asset_id": "LINE-B-CARTONER",
+    "start": "2026-06-02T11:15:00Z",
+    "minutes": 38,
+    "cause_code": "FILM_FAULT",
+    "note": "Shrink film web break"
+  },
+  {
+    "asset_id": "LINE-B-CARTONER",
+    "start": "2026-06-03T09:00:00Z",
+    "minutes": 8,
+    "cause_code": "PALLET_SWAP",
+    "note": "Outfeed pallet swap"
+  }
+]

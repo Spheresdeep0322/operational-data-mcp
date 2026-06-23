@@ -1,26 +1,48 @@
 {
   "name": "operational-data-mcp",
-  "version": "1.0.0",
-  "description": "MCP server for real-time operational data visibility across industrial systems",
-  "main": "src/index.js",
+  "version": "0.1.0",
+  "description": "An MCP server that exposes operational/industrial telemetry to Claude and other MCP clients. Built to demonstrate the pattern of unifying fragmented plant-floor data behind a single queryable interface.",
   "type": "module",
+  "main": "src/index.js",
+  "bin": {
+    "operational-data-mcp": "src/index.js"
+  },
+  "files": [
+    "src",
+    "examples",
+    "README.md",
+    "LICENSE"
+  ],
   "scripts": {
     "start": "node src/index.js",
-    "dev": "node src/index.js"
+    "inspect": "npx @modelcontextprotocol/inspector node src/index.js"
   },
   "keywords": [
     "mcp",
-    "operational-data",
-    "real-time",
+    "model-context-protocol",
+    "claude",
+    "anthropic",
     "industrial",
-    "visibility"
+    "telemetry",
+    "operational-data",
+    "manufacturing",
+    "agents"
   ],
-  "author": "Lee Marcum",
+  "author": "Lee Marcum <leehmarcum416@gmail.com>",
   "license": "MIT",
-  "dependencies": {
-    "@anthropic-ai/sdk": "^0.16.0"
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Spheresdeep0322/operational-data-mcp.git"
   },
+  "bugs": {
+    "url": "https://github.com/Spheresdeep0322/operational-data-mcp/issues"
+  },
+  "homepage": "https://github.com/Spheresdeep0322/operational-data-mcp#readme",
   "engines": {
-    "node": ">=18.0.0"
+    "node": ">=18"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.0.0",
+    "zod": "^3.23.8"
   }
 }

@@ -1,0 +1,32 @@
+[
+  {
+    "id": "LINE-A-FILLER",
+    "name": "Line A Pint Filler",
+    "line": "A",
+    "type": "filler",
+    "product": "Pint cartons (vanilla / chocolate / strawberry)",
+    "target_per_hour": 4800,
+    "vendor": "Tetra Pak",
+    "controller": "Allen-Bradley CompactLogix"
+  },
+  {
+    "id": "LINE-A-LIDDER",
+    "name": "Line A Pint Lidder / Capper",
+    "line": "A",
+    "type": "lidder",
+    "product": "Pint cartons (vanilla / chocolate / strawberry)",
+    "target_per_hour": 4800,
+    "vendor": "Adcor",
+    "controller": "Siemens S7-1500"
+  },
+  {
+    "id": "LINE-B-CARTONER",
+    "name": "Line B Multi-Pack Cartoner",
+    "line": "B",
+    "type": "cartoner",
+    "product": "6-pack pint case",
+    "target_per_hour": 800,
+    "vendor": "ProMach",
+    "controller": "Allen-Bradley CompactLogix"
+  }
+]

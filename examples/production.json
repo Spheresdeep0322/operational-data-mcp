@@ -1,0 +1,1082 @@
+[
+  {
+    "timestamp": "2026-06-01T06:00:00.000Z",
+    "asset_id": "LINE-A-FILLER",
+    "count": 4934
+  },
+  {
+    "timestamp": "2026-06-01T07:00:00.000Z",
+    "asset_id": "LINE-A-FILLER",
+    "count": 4743
+  },
+  {
+    "timestamp": "2026-06-01T08:00:00.000Z",
+    "asset_id": "LINE-A-FILLER",
+    "count": 4663
+  },
+  {
+    "timestamp": "2026-06-01T09:00:00.000Z",
+    "asset_id": "LINE-A-FILLER",
+    "count": 4809
+  },
+  {
+    "timestamp": "2026-06-01T10:00:00.000Z",
+    "asset_id": "LINE-A-FILLER",
+    "count": 4742
+  },
+  {
+    "timestamp": "2026-06-01T11:00:00.000Z",
+    "asset_id": "LINE-A-FILLER",
+    "count": 4933
+  },
+  {
+    "timestamp": "2026-06-01T12:00:00.000Z",
+    "asset_id": "LINE-A-FILLER",
+    "count": 4801
+  },
+  {
+    "timestamp": "2026-06-01T13:00:00.000Z",
+    "asset_id": "LINE-A-FILLER",
+    "count": 4906
+  },
+  {
+    "timestamp": "2026-06-01T14:00:00.000Z",
+    "asset_id": "LINE-A-FILLER",
+    "count": 4886
+  },
+  {
+    "timestamp": "2026-06-01T15:00:00.000Z",
+    "asset_id": "LINE-A-FILLER",
+    "count": 4913
+  },
+  {
+    "timestamp": "2026-06-01T16:00:00.000Z",
+    "asset_id": "LINE-A-FILLER",
+    "count": 4913
+  },
+  {
+    "timestamp": "2026-06-01T17:00:00.000Z",
+    "asset_id": "LINE-A-FILLER",
+    "count": 4698
+  },
+  {
+    "timestamp": "2026-06-01T18:00:00.000Z",
+    "asset_id": "LINE-A-FILLER",
+    "count": 4812
+  },
+  {
+    "timestamp": "2026-06-01T19:00:00.000Z",
+    "asset_id": "LINE-A-FILLER",
+    "count": 4735
+  },
+  {
+    "timestamp": "2026-06-01T20:00:00.000Z",
+    "asset_id": "LINE-A-FILLER",
+    "count": 4703
+  },
+  {
+    "timestamp": "2026-06-01T21:00:00.000Z",
+    "asset_id": "LINE-A-FILLER",
+    "count": 4779
+  },
+  {
+    "timestamp": "2026-06-01T22:00:00.000Z",
+    "asset_id": "LINE-A-FILLER",
+    "count": 4827
+  },
+  {
+    "timestamp": "2026-06-01T23:00:00.000Z",
+    "asset_id": "LINE-A-FILLER",
+    "count": 4760
+  },
+  {
+    "timestamp": "2026-06-02T00:00:00.000Z",
+    "asset_id": "LINE-A-FILLER",
+    "count": 4711
+  },
+  {
+    "timestamp": "2026-06-02T01:00:00.000Z",
+    "asset_id": "LINE-A-FILLER",
+    "count": 4885
+  },
+  {
+    "timestamp": "2026-06-02T02:00:00.000Z",
+    "asset_id": "LINE-A-FILLER",
+    "count": 0
+  },
+  {
+    "timestamp": "2026-06-02T03:00:00.000Z",
+    "asset_id": "LINE-A-FILLER",
+    "count": 2362
+  },
+  {
+    "timestamp": "2026-06-02T04:00:00.000Z",
+    "asset_id": "LINE-A-FILLER",
+    "count": 4792
+  },
+  {
+    "timestamp": "2026-06-02T05:00:00.000Z",
+    "asset_id": "LINE-A-FILLER",
+    "count": 4830
+  },
+  {
+    "timestamp": "2026-06-02T06:00:00.000Z",
+    "asset_id": "LINE-A-FILLER",
+    "count": 4939
+  },
+  {
+    "timestamp": "2026-06-02T07:00:00.000Z",
+    "asset_id": "LINE-A-FILLER",
+    "count": 4900
+  },
+  {
+    "timestamp": "2026-06-02T08:00:00.000Z",
+    "asset_id": "LINE-A-FILLER",
+    "count": 4752
+  },
+  {
+    "timestamp": "2026-06-02T09:00:00.000Z",
+    "asset_id": "LINE-A-FILLER",
+    "count": 4820
+  },
+  {
+    "timestamp": "2026-06-02T10:00:00.000Z",
+    "asset_id": "LINE-A-FILLER",
+    "count": 4775
+  },
+  {
+    "timestamp": "2026-06-02T11:00:00.000Z",
+    "asset_id": "LINE-A-FILLER",
+    "count": 4660
+  },
+  {
+    "timestamp": "2026-06-02T12:00:00.000Z",
+    "asset_id": "LINE-A-FILLER",
+    "count": 4795
+  },
+  {
+    "timestamp": "2026-06-02T13:00:00.000Z",
+    "asset_id": "LINE-A-FILLER",
+    "count": 4853
+  },
+  {
+    "timestamp": "2026-06-02T14:00:00.000Z",
+    "asset_id": "LINE-A-FILLER",
+    "count": 4939
+  },
+  {
+    "timestamp": "2026-06-02T15:00:00.000Z",
+    "asset_id": "LINE-A-FILLER",
+    "count": 4699
+  },
+  {
+    "timestamp": "2026-06-02T16:00:00.000Z",
+    "asset_id": "LINE-A-FILLER",
+    "count": 4783
+  },
+  {
+    "timestamp": "2026-06-02T17:00:00.000Z",
+    "asset_id": "LINE-A-FILLER",
+    "count": 4824
+  },
+  {
+    "timestamp": "2026-06-02T18:00:00.000Z",
+    "asset_id": "LINE-A-FILLER",
+    "count": 1175
+  },
+  {
+    "timestamp": "2026-06-02T19:00:00.000Z",
+    "asset_id": "LINE-A-FILLER",
+    "count": 4842
+  },
+  {
+    "timestamp": "2026-06-02T20:00:00.000Z",
+    "asset_id": "LINE-A-FILLER",
+    "count": 4712
+  },
+  {
+    "timestamp": "2026-06-02T21:00:00.000Z",
+    "asset_id": "LINE-A-FILLER",
+    "count": 4841
+  },
+  {
+    "timestamp": "2026-06-02T22:00:00.000Z",
+    "asset_id": "LINE-A-FILLER",
+    "count": 4735
+  },
+  {
+    "timestamp": "2026-06-02T23:00:00.000Z",
+    "asset_id": "LINE-A-FILLER",
+    "count": 4785
+  },
+  {
+    "timestamp": "2026-06-03T00:00:00.000Z",
+    "asset_id": "LINE-A-FILLER",
+    "count": 4663
+  },
+  {
+    "timestamp": "2026-06-03T01:00:00.000Z",
+    "asset_id": "LINE-A-FILLER",
+    "count": 4755
+  },
+  {
+    "timestamp": "2026-06-03T02:00:00.000Z",
+    "asset_id": "LINE-A-FILLER",
+    "count": 4676
+  },
+  {
+    "timestamp": "2026-06-03T03:00:00.000Z",
+    "asset_id": "LINE-A-FILLER",
+    "count": 4686
+  },
+  {
+    "timestamp": "2026-06-03T04:00:00.000Z",
+    "asset_id": "LINE-A-FILLER",
+    "count": 4816
+  },
+  {
+    "timestamp": "2026-06-03T05:00:00.000Z",
+    "asset_id": "LINE-A-FILLER",
+    "count": 4925
+  },
+  {
+    "timestamp": "2026-06-03T06:00:00.000Z",
+    "asset_id": "LINE-A-FILLER",
+    "count": 4779
+  },
+  {
+    "timestamp": "2026-06-03T07:00:00.000Z",
+    "asset_id": "LINE-A-FILLER",
+    "count": 4738
+  },
+  {
+    "timestamp": "2026-06-03T08:00:00.000Z",
+    "asset_id": "LINE-A-FILLER",
+    "count": 4662
+  },
+  {
+    "timestamp": "2026-06-03T09:00:00.000Z",
+    "asset_id": "LINE-A-FILLER",
+    "count": 4852
+  },
+  {
+    "timestamp": "2026-06-03T10:00:00.000Z",
+    "asset_id": "LINE-A-FILLER",
+    "count": 4917
+  },
+  {
+    "timestamp": "2026-06-03T11:00:00.000Z",
+    "asset_id": "LINE-A-FILLER",
+    "count": 4702
+  },
+  {
+    "timestamp": "2026-06-03T12:00:00.000Z",
+    "asset_id": "LINE-A-FILLER",
+    "count": 4775
+  },
+  {
+    "timestamp": "2026-06-03T13:00:00.000Z",
+    "asset_id": "LINE-A-FILLER",
+    "count": 4934
+  },
+  {
+    "timestamp": "2026-06-03T14:00:00.000Z",
+    "asset_id": "LINE-A-FILLER",
+    "count": 4879
+  },
+  {
+    "timestamp": "2026-06-03T15:00:00.000Z",
+    "asset_id": "LINE-A-FILLER",
+    "count": 4856
+  },
+  {
+    "timestamp": "2026-06-03T16:00:00.000Z",
+    "asset_id": "LINE-A-FILLER",
+    "count": 4874
+  },
+  {
+    "timestamp": "2026-06-03T17:00:00.000Z",
+    "asset_id": "LINE-A-FILLER",
+    "count": 4828
+  },
+  {
+    "timestamp": "2026-06-03T18:00:00.000Z",
+    "asset_id": "LINE-A-FILLER",
+    "count": 4679
+  },
+  {
+    "timestamp": "2026-06-03T19:00:00.000Z",
+    "asset_id": "LINE-A-FILLER",
+    "count": 4787
+  },
+  {
+    "timestamp": "2026-06-03T20:00:00.000Z",
+    "asset_id": "LINE-A-FILLER",
+    "count": 4825
+  },
+  {
+    "timestamp": "2026-06-03T21:00:00.000Z",
+    "asset_id": "LINE-A-FILLER",
+    "count": 4717
+  },
+  {
+    "timestamp": "2026-06-03T22:00:00.000Z",
+    "asset_id": "LINE-A-FILLER",
+    "count": 4805
+  },
+  {
+    "timestamp": "2026-06-03T23:00:00.000Z",
+    "asset_id": "LINE-A-FILLER",
+    "count": 4889
+  },
+  {
+    "timestamp": "2026-06-04T00:00:00.000Z",
+    "asset_id": "LINE-A-FILLER",
+    "count": 4737
+  },
+  {
+    "timestamp": "2026-06-04T01:00:00.000Z",
+    "asset_id": "LINE-A-FILLER",
+    "count": 4748
+  },
+  {
+    "timestamp": "2026-06-04T02:00:00.000Z",
+    "asset_id": "LINE-A-FILLER",
+    "count": 4696
+  },
+  {
+    "timestamp": "2026-06-04T03:00:00.000Z",
+    "asset_id": "LINE-A-FILLER",
+    "count": 4665
+  },
+  {
+    "timestamp": "2026-06-04T04:00:00.000Z",
+    "asset_id": "LINE-A-FILLER",
+    "count": 4829
+  },
+  {
+    "timestamp": "2026-06-04T05:00:00.000Z",
+    "asset_id": "LINE-A-FILLER",
+    "count": 4671
+  },
+  {
+    "timestamp": "2026-06-01T06:00:00.000Z",
+    "asset_id": "LINE-A-LIDDER",
+    "count": 4767
+  },
+  {
+    "timestamp": "2026-06-01T07:00:00.000Z",
+    "asset_id": "LINE-A-LIDDER",
+    "count": 4853
+  },
+  {
+    "timestamp": "2026-06-01T08:00:00.000Z",
+    "asset_id": "LINE-A-LIDDER",
+    "count": 4738
+  },
+  {
+    "timestamp": "2026-06-01T09:00:00.000Z",
+    "asset_id": "LINE-A-LIDDER",
+    "count": 4741
+  },
+  {
+    "timestamp": "2026-06-01T10:00:00.000Z",
+    "asset_id": "LINE-A-LIDDER",
+    "count": 4677
+  },
+  {
+    "timestamp": "2026-06-01T11:00:00.000Z",
+    "asset_id": "LINE-A-LIDDER",
+    "count": 4929
+  },
+  {
+    "timestamp": "2026-06-01T12:00:00.000Z",
+    "asset_id": "LINE-A-LIDDER",
+    "count": 4662
+  },
+  {
+    "timestamp": "2026-06-01T13:00:00.000Z",
+    "asset_id": "LINE-A-LIDDER",
+    "count": 4833
+  },
+  {
+    "timestamp": "2026-06-01T14:00:00.000Z",
+    "asset_id": "LINE-A-LIDDER",
+    "count": 4738
+  },
+  {
+    "timestamp": "2026-06-01T15:00:00.000Z",
+    "asset_id": "LINE-A-LIDDER",
+    "count": 4905
+  },
+  {
+    "timestamp": "2026-06-01T16:00:00.000Z",
+    "asset_id": "LINE-A-LIDDER",
+    "count": 4940
+  },
+  {
+    "timestamp": "2026-06-01T17:00:00.000Z",
+    "asset_id": "LINE-A-LIDDER",
+    "count": 4706
+  },
+  {
+    "timestamp": "2026-06-01T18:00:00.000Z",
+    "asset_id": "LINE-A-LIDDER",
+    "count": 4745
+  },
+  {
+    "timestamp": "2026-06-01T19:00:00.000Z",
+    "asset_id": "LINE-A-LIDDER",
+    "count": 4912
+  },
+  {
+    "timestamp": "2026-06-01T20:00:00.000Z",
+    "asset_id": "LINE-A-LIDDER",
+    "count": 4861
+  },
+  {
+    "timestamp": "2026-06-01T21:00:00.000Z",
+    "asset_id": "LINE-A-LIDDER",
+    "count": 4773
+  },
+  {
+    "timestamp": "2026-06-01T22:00:00.000Z",
+    "asset_id": "LINE-A-LIDDER",
+    "count": 4856
+  },
+  {
+    "timestamp": "2026-06-01T23:00:00.000Z",
+    "asset_id": "LINE-A-LIDDER",
+    "count": 4853
+  },
+  {
+    "timestamp": "2026-06-02T00:00:00.000Z",
+    "asset_id": "LINE-A-LIDDER",
+    "count": 4673
+  },
+  {
+    "timestamp": "2026-06-02T01:00:00.000Z",
+    "asset_id": "LINE-A-LIDDER",
+    "count": 4856
+  },
+  {
+    "timestamp": "2026-06-02T02:00:00.000Z",
+    "asset_id": "LINE-A-LIDDER",
+    "count": 0
+  },
+  {
+    "timestamp": "2026-06-02T03:00:00.000Z",
+    "asset_id": "LINE-A-LIDDER",
+    "count": 2380
+  },
+  {
+    "timestamp": "2026-06-02T04:00:00.000Z",
+    "asset_id": "LINE-A-LIDDER",
+    "count": 4844
+  },
+  {
+    "timestamp": "2026-06-02T05:00:00.000Z",
+    "asset_id": "LINE-A-LIDDER",
+    "count": 4841
+  },
+  {
+    "timestamp": "2026-06-02T06:00:00.000Z",
+    "asset_id": "LINE-A-LIDDER",
+    "count": 4710
+  },
+  {
+    "timestamp": "2026-06-02T07:00:00.000Z",
+    "asset_id": "LINE-A-LIDDER",
+    "count": 4768
+  },
+  {
+    "timestamp": "2026-06-02T08:00:00.000Z",
+    "asset_id": "LINE-A-LIDDER",
+    "count": 4878
+  },
+  {
+    "timestamp": "2026-06-02T09:00:00.000Z",
+    "asset_id": "LINE-A-LIDDER",
+    "count": 4770
+  },
+  {
+    "timestamp": "2026-06-02T10:00:00.000Z",
+    "asset_id": "LINE-A-LIDDER",
+    "count": 4726
+  },
+  {
+    "timestamp": "2026-06-02T11:00:00.000Z",
+    "asset_id": "LINE-A-LIDDER",
+    "count": 4770
+  },
+  {
+    "timestamp": "2026-06-02T12:00:00.000Z",
+    "asset_id": "LINE-A-LIDDER",
+    "count": 4750
+  },
+  {
+    "timestamp": "2026-06-02T13:00:00.000Z",
+    "asset_id": "LINE-A-LIDDER",
+    "count": 4673
+  },
+  {
+    "timestamp": "2026-06-02T14:00:00.000Z",
+    "asset_id": "LINE-A-LIDDER",
+    "count": 4826
+  },
+  {
+    "timestamp": "2026-06-02T15:00:00.000Z",
+    "asset_id": "LINE-A-LIDDER",
+    "count": 4803
+  },
+  {
+    "timestamp": "2026-06-02T16:00:00.000Z",
+    "asset_id": "LINE-A-LIDDER",
+    "count": 4672
+  },
+  {
+    "timestamp": "2026-06-02T17:00:00.000Z",
+    "asset_id": "LINE-A-LIDDER",
+    "count": 4805
+  },
+  {
+    "timestamp": "2026-06-02T18:00:00.000Z",
+    "asset_id": "LINE-A-LIDDER",
+    "count": 1190
+  },
+  {
+    "timestamp": "2026-06-02T19:00:00.000Z",
+    "asset_id": "LINE-A-LIDDER",
+    "count": 4866
+  },
+  {
+    "timestamp": "2026-06-02T20:00:00.000Z",
+    "asset_id": "LINE-A-LIDDER",
+    "count": 4713
+  },
+  {
+    "timestamp": "2026-06-02T21:00:00.000Z",
+    "asset_id": "LINE-A-LIDDER",
+    "count": 4765
+  },
+  {
+    "timestamp": "2026-06-02T22:00:00.000Z",
+    "asset_id": "LINE-A-LIDDER",
+    "count": 4690
+  },
+  {
+    "timestamp": "2026-06-02T23:00:00.000Z",
+    "asset_id": "LINE-A-LIDDER",
+    "count": 4913
+  },
+  {
+    "timestamp": "2026-06-03T00:00:00.000Z",
+    "asset_id": "LINE-A-LIDDER",
+    "count": 4909
+  },
+  {
+    "timestamp": "2026-06-03T01:00:00.000Z",
+    "asset_id": "LINE-A-LIDDER",
+    "count": 4802
+  },
+  {
+    "timestamp": "2026-06-03T02:00:00.000Z",
+    "asset_id": "LINE-A-LIDDER",
+    "count": 4822
+  },
+  {
+    "timestamp": "2026-06-03T03:00:00.000Z",
+    "asset_id": "LINE-A-LIDDER",
+    "count": 4799
+  },
+  {
+    "timestamp": "2026-06-03T04:00:00.000Z",
+    "asset_id": "LINE-A-LIDDER",
+    "count": 4825
+  },
+  {
+    "timestamp": "2026-06-03T05:00:00.000Z",
+    "asset_id": "LINE-A-LIDDER",
+    "count": 4738
+  },
+  {
+    "timestamp": "2026-06-03T06:00:00.000Z",
+    "asset_id": "LINE-A-LIDDER",
+    "count": 4690
+  },
+  {
+    "timestamp": "2026-06-03T07:00:00.000Z",
+    "asset_id": "LINE-A-LIDDER",
+    "count": 4746
+  },
+  {
+    "timestamp": "2026-06-03T08:00:00.000Z",
+    "asset_id": "LINE-A-LIDDER",
+    "count": 4678
+  },
+  {
+    "timestamp": "2026-06-03T09:00:00.000Z",
+    "asset_id": "LINE-A-LIDDER",
+    "count": 4686
+  },
+  {
+    "timestamp": "2026-06-03T10:00:00.000Z",
+    "asset_id": "LINE-A-LIDDER",
+    "count": 4931
+  },
+  {
+    "timestamp": "2026-06-03T11:00:00.000Z",
+    "asset_id": "LINE-A-LIDDER",
+    "count": 4661
+  },
+  {
+    "timestamp": "2026-06-03T12:00:00.000Z",
+    "asset_id": "LINE-A-LIDDER",
+    "count": 4815
+  },
+  {
+    "timestamp": "2026-06-03T13:00:00.000Z",
+    "asset_id": "LINE-A-LIDDER",
+    "count": 4838
+  },
+  {
+    "timestamp": "2026-06-03T14:00:00.000Z",
+    "asset_id": "LINE-A-LIDDER",
+    "count": 3122
+  },
+  {
+    "timestamp": "2026-06-03T15:00:00.000Z",
+    "asset_id": "LINE-A-LIDDER",
+    "count": 4740
+  },
+  {
+    "timestamp": "2026-06-03T16:00:00.000Z",
+    "asset_id": "LINE-A-LIDDER",
+    "count": 4735
+  },
+  {
+    "timestamp": "2026-06-03T17:00:00.000Z",
+    "asset_id": "LINE-A-LIDDER",
+    "count": 4749
+  },
+  {
+    "timestamp": "2026-06-03T18:00:00.000Z",
+    "asset_id": "LINE-A-LIDDER",
+    "count": 4919
+  },
+  {
+    "timestamp": "2026-06-03T19:00:00.000Z",
+    "asset_id": "LINE-A-LIDDER",
+    "count": 4885
+  },
+  {
+    "timestamp": "2026-06-03T20:00:00.000Z",
+    "asset_id": "LINE-A-LIDDER",
+    "count": 4721
+  },
+  {
+    "timestamp": "2026-06-03T21:00:00.000Z",
+    "asset_id": "LINE-A-LIDDER",
+    "count": 4702
+  },
+  {
+    "timestamp": "2026-06-03T22:00:00.000Z",
+    "asset_id": "LINE-A-LIDDER",
+    "count": 4939
+  },
+  {
+    "timestamp": "2026-06-03T23:00:00.000Z",
+    "asset_id": "LINE-A-LIDDER",
+    "count": 4818
+  },
+  {
+    "timestamp": "2026-06-04T00:00:00.000Z",
+    "asset_id": "LINE-A-LIDDER",
+    "count": 4742
+  },
+  {
+    "timestamp": "2026-06-04T01:00:00.000Z",
+    "asset_id": "LINE-A-LIDDER",
+    "count": 4789
+  },
+  {
+    "timestamp": "2026-06-04T02:00:00.000Z",
+    "asset_id": "LINE-A-LIDDER",
+    "count": 4933
+  },
+  {
+    "timestamp": "2026-06-04T03:00:00.000Z",
+    "asset_id": "LINE-A-LIDDER",
+    "count": 4804
+  },
+  {
+    "timestamp": "2026-06-04T04:00:00.000Z",
+    "asset_id": "LINE-A-LIDDER",
+    "count": 4751
+  },
+  {
+    "timestamp": "2026-06-04T05:00:00.000Z",
+    "asset_id": "LINE-A-LIDDER",
+    "count": 4730
+  },
+  {
+    "timestamp": "2026-06-01T06:00:00.000Z",
+    "asset_id": "LINE-B-CARTONER",
+    "count": 793
+  },
+  {
+    "timestamp": "2026-06-01T07:00:00.000Z",
+    "asset_id": "LINE-B-CARTONER",
+    "count": 799
+  },
+  {
+    "timestamp": "2026-06-01T08:00:00.000Z",
+    "asset_id": "LINE-B-CARTONER",
+    "count": 784
+  },
+  {
+    "timestamp": "2026-06-01T09:00:00.000Z",
+    "asset_id": "LINE-B-CARTONER",
+    "count": 778
+  },
+  {
+    "timestamp": "2026-06-01T10:00:00.000Z",
+    "asset_id": "LINE-B-CARTONER",
+    "count": 796
+  },
+  {
+    "timestamp": "2026-06-01T11:00:00.000Z",
+    "asset_id": "LINE-B-CARTONER",
+    "count": 823
+  },
+  {
+    "timestamp": "2026-06-01T12:00:00.000Z",
+    "asset_id": "LINE-B-CARTONER",
+    "count": 818
+  },
+  {
+    "timestamp": "2026-06-01T13:00:00.000Z",
+    "asset_id": "LINE-B-CARTONER",
+    "count": 782
+  },
+  {
+    "timestamp": "2026-06-01T14:00:00.000Z",
+    "asset_id": "LINE-B-CARTONER",
+    "count": 812
+  },
+  {
+    "timestamp": "2026-06-01T15:00:00.000Z",
+    "asset_id": "LINE-B-CARTONER",
+    "count": 822
+  },
+  {
+    "timestamp": "2026-06-01T16:00:00.000Z",
+    "asset_id": "LINE-B-CARTONER",
+    "count": 778
+  },
+  {
+    "timestamp": "2026-06-01T17:00:00.000Z",
+    "asset_id": "LINE-B-CARTONER",
+    "count": 783
+  },
+  {
+    "timestamp": "2026-06-01T18:00:00.000Z",
+    "asset_id": "LINE-B-CARTONER",
+    "count": 786
+  },
+  {
+    "timestamp": "2026-06-01T19:00:00.000Z",
+    "asset_id": "LINE-B-CARTONER",
+    "count": 815
+  },
+  {
+    "timestamp": "2026-06-01T20:00:00.000Z",
+    "asset_id": "LINE-B-CARTONER",
+    "count": 804
+  },
+  {
+    "timestamp": "2026-06-01T21:00:00.000Z",
+    "asset_id": "LINE-B-CARTONER",
+    "count": 806
+  },
+  {
+    "timestamp": "2026-06-01T22:00:00.000Z",
+    "asset_id": "LINE-B-CARTONER",
+    "count": 781
+  },
+  {
+    "timestamp": "2026-06-01T23:00:00.000Z",
+    "asset_id": "LINE-B-CARTONER",
+    "count": 787
+  },
+  {
+    "timestamp": "2026-06-02T00:00:00.000Z",
+    "asset_id": "LINE-B-CARTONER",
+    "count": 781
+  },
+  {
+    "timestamp": "2026-06-02T01:00:00.000Z",
+    "asset_id": "LINE-B-CARTONER",
+    "count": 784
+  },
+  {
+    "timestamp": "2026-06-02T02:00:00.000Z",
+    "asset_id": "LINE-B-CARTONER",
+    "count": 782
+  },
+  {
+    "timestamp": "2026-06-02T03:00:00.000Z",
+    "asset_id": "LINE-B-CARTONER",
+    "count": 806
+  },
+  {
+    "timestamp": "2026-06-02T04:00:00.000Z",
+    "asset_id": "LINE-B-CARTONER",
+    "count": 802
+  },
+  {
+    "timestamp": "2026-06-02T05:00:00.000Z",
+    "asset_id": "LINE-B-CARTONER",
+    "count": 807
+  },
+  {
+    "timestamp": "2026-06-02T06:00:00.000Z",
+    "asset_id": "LINE-B-CARTONER",
+    "count": 813
+  },
+  {
+    "timestamp": "2026-06-02T07:00:00.000Z",
+    "asset_id": "LINE-B-CARTONER",
+    "count": 798
+  },
+  {
+    "timestamp": "2026-06-02T08:00:00.000Z",
+    "asset_id": "LINE-B-CARTONER",
+    "count": 784
+  },
+  {
+    "timestamp": "2026-06-02T09:00:00.000Z",
+    "asset_id": "LINE-B-CARTONER",
+    "count": 800
+  },
+  {
+    "timestamp": "2026-06-02T10:00:00.000Z",
+    "asset_id": "LINE-B-CARTONER",
+    "count": 785
+  },
+  {
+    "timestamp": "2026-06-02T11:00:00.000Z",
+    "asset_id": "LINE-B-CARTONER",
+    "count": 290
+  },
+  {
+    "timestamp": "2026-06-02T12:00:00.000Z",
+    "asset_id": "LINE-B-CARTONER",
+    "count": 794
+  },
+  {
+    "timestamp": "2026-06-02T13:00:00.000Z",
+    "asset_id": "LINE-B-CARTONER",
+    "count": 779
+  },
+  {
+    "timestamp": "2026-06-02T14:00:00.000Z",
+    "asset_id": "LINE-B-CARTONER",
+    "count": 782
+  },
+  {
+    "timestamp": "2026-06-02T15:00:00.000Z",
+    "asset_id": "LINE-B-CARTONER",
+    "count": 779
+  },
+  {
+    "timestamp": "2026-06-02T16:00:00.000Z",
+    "asset_id": "LINE-B-CARTONER",
+    "count": 790
+  },
+  {
+    "timestamp": "2026-06-02T17:00:00.000Z",
+    "asset_id": "LINE-B-CARTONER",
+    "count": 818
+  },
+  {
+    "timestamp": "2026-06-02T18:00:00.000Z",
+    "asset_id": "LINE-B-CARTONER",
+    "count": 779
+  },
+  {
+    "timestamp": "2026-06-02T19:00:00.000Z",
+    "asset_id": "LINE-B-CARTONER",
+    "count": 785
+  },
+  {
+    "timestamp": "2026-06-02T20:00:00.000Z",
+    "asset_id": "LINE-B-CARTONER",
+    "count": 822
+  },
+  {
+    "timestamp": "2026-06-02T21:00:00.000Z",
+    "asset_id": "LINE-B-CARTONER",
+    "count": 820
+  },
+  {
+    "timestamp": "2026-06-02T22:00:00.000Z",
+    "asset_id": "LINE-B-CARTONER",
+    "count": 822
+  },
+  {
+    "timestamp": "2026-06-02T23:00:00.000Z",
+    "asset_id": "LINE-B-CARTONER",
+    "count": 800
+  },
+  {
+    "timestamp": "2026-06-03T00:00:00.000Z",
+    "asset_id": "LINE-B-CARTONER",
+    "count": 779
+  },
+  {
+    "timestamp": "2026-06-03T01:00:00.000Z",
+    "asset_id": "LINE-B-CARTONER",
+    "count": 813
+  },
+  {
+    "timestamp": "2026-06-03T02:00:00.000Z",
+    "asset_id": "LINE-B-CARTONER",
+    "count": 813
+  },
+  {
+    "timestamp": "2026-06-03T03:00:00.000Z",
+    "asset_id": "LINE-B-CARTONER",
+    "count": 807
+  },
+  {
+    "timestamp": "2026-06-03T04:00:00.000Z",
+    "asset_id": "LINE-B-CARTONER",
+    "count": 811
+  },
+  {
+    "timestamp": "2026-06-03T05:00:00.000Z",
+    "asset_id": "LINE-B-CARTONER",
+    "count": 791
+  },
+  {
+    "timestamp": "2026-06-03T06:00:00.000Z",
+    "asset_id": "LINE-B-CARTONER",
+    "count": 815
+  },
+  {
+    "timestamp": "2026-06-03T07:00:00.000Z",
+    "asset_id": "LINE-B-CARTONER",
+    "count": 805
+  },
+  {
+    "timestamp": "2026-06-03T08:00:00.000Z",
+    "asset_id": "LINE-B-CARTONER",
+    "count": 824
+  },
+  {
+    "timestamp": "2026-06-03T09:00:00.000Z",
+    "asset_id": "LINE-B-CARTONER",
+    "count": 704
+  },
+  {
+    "timestamp": "2026-06-03T10:00:00.000Z",
+    "asset_id": "LINE-B-CARTONER",
+    "count": 806
+  },
+  {
+    "timestamp": "2026-06-03T11:00:00.000Z",
+    "asset_id": "LINE-B-CARTONER",
+    "count": 813
+  },
+  {
+    "timestamp": "2026-06-03T12:00:00.000Z",
+    "asset_id": "LINE-B-CARTONER",
+    "count": 808
+  },
+  {
+    "timestamp": "2026-06-03T13:00:00.000Z",
+    "asset_id": "LINE-B-CARTONER",
+    "count": 782
+  },
+  {
+    "timestamp": "2026-06-03T14:00:00.000Z",
+    "asset_id": "LINE-B-CARTONER",
+    "count": 781
+  },
+  {
+    "timestamp": "2026-06-03T15:00:00.000Z",
+    "asset_id": "LINE-B-CARTONER",
+    "count": 806
+  },
+  {
+    "timestamp": "2026-06-03T16:00:00.000Z",
+    "asset_id": "LINE-B-CARTONER",
+    "count": 785
+  },
+  {
+    "timestamp": "2026-06-03T17:00:00.000Z",
+    "asset_id": "LINE-B-CARTONER",
+    "count": 822
+  },
+  {
+    "timestamp": "2026-06-03T18:00:00.000Z",
+    "asset_id": "LINE-B-CARTONER",
+    "count": 795
+  },
+  {
+    "timestamp": "2026-06-03T19:00:00.000Z",
+    "asset_id": "LINE-B-CARTONER",
+    "count": 807
+  },
+  {
+    "timestamp": "2026-06-03T20:00:00.000Z",
+    "asset_id": "LINE-B-CARTONER",
+    "count": 808
+  },
+  {
+    "timestamp": "2026-06-03T21:00:00.000Z",
+    "asset_id": "LINE-B-CARTONER",
+    "count": 812
+  },
+  {
+    "timestamp": "2026-06-03T22:00:00.000Z",
+    "asset_id": "LINE-B-CARTONER",
+    "count": 798
+  },
+  {
+    "timestamp": "2026-06-03T23:00:00.000Z",
+    "asset_id": "LINE-B-CARTONER",
+    "count": 782
+  },
+  {
+    "timestamp": "2026-06-04T00:00:00.000Z",
+    "asset_id": "LINE-B-CARTONER",
+    "count": 782
+  },
+  {
+    "timestamp": "2026-06-04T01:00:00.000Z",
+    "asset_id": "LINE-B-CARTONER",
+    "count": 809
+  },
+  {
+    "timestamp": "2026-06-04T02:00:00.000Z",
+    "asset_id": "LINE-B-CARTONER",
+    "count": 784
+  },
+  {
+    "timestamp": "2026-06-04T03:00:00.000Z",
+    "asset_id": "LINE-B-CARTONER",
+    "count": 787
+  },
+  {
+    "timestamp": "2026-06-04T04:00:00.000Z",
+    "asset_id": "LINE-B-CARTONER",
+    "count": 799
+  },
+  {
+    "timestamp": "2026-06-04T05:00:00.000Z",
+    "asset_id": "LINE-B-CARTONER",
+    "count": 777
+  }
+]
