@@ -1,7 +1,7 @@
 {
   "name": "operational-data-mcp",
-  "version": "0.1.0",
-  "description": "An MCP server that exposes operational/industrial telemetry to Claude and other MCP clients. Built to demonstrate the pattern of unifying fragmented plant-floor data behind a single queryable interface.",
+  "version": "1.0.0",
+  "description": "MCP server for real-time operational data visibility across industrial systems",
   "type": "module",
   "main": "src/index.js",
   "bin": {
@@ -32,14 +32,14 @@
   "license": "MIT",
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/Spheresdeep0322/operational-data-mcp.git"
+    "url": "git+https://github.com/leemarcum/operational-data-mcp.git"
   },
   "bugs": {
-    "url": "https://github.com/Spheresdeep0322/operational-data-mcp/issues"
+    "url": "https://github.com/leemarcum/operational-data-mcp/issues"
   },
-  "homepage": "https://github.com/Spheresdeep0322/operational-data-mcp#readme",
+  "homepage": "https://github.com/leemarcum/operational-data-mcp#readme",
   "engines": {
-    "node": ">=18"
+    "node": ">=18.0.0"
   },
   "dependencies": {
     "@modelcontextprotocol/sdk": "^1.0.0",

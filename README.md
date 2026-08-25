@@ -123,7 +123,7 @@ Anything extra in those objects is preserved and returned to the client. That's 
 ## Run from source
 
 ```bash
-git clone https://github.com/Spheresdeep0322/operational-data-mcp
+git clone https://github.com/leemarcum/operational-data-mcp
 cd operational-data-mcp
 npm install
 npm start
@@ -163,7 +163,7 @@ I spent fifteen years working in industrial automation — robotics, controls, p
 The cleanest production version of that pattern was at an ice cream plant where I networked previously-isolated lines together for real-time downtime and throughput visibility. The bundled dataset is a sanitized echo of what that data looked like.
 
 — Lee Marcum
-[github.com/Spheresdeep0322](https://github.com/Spheresdeep0322)
+[github.com/leemarcum](https://github.com/leemarcum)
 
 ---
 
