@@ -5,24 +5,24 @@ A [Model Context Protocol](https://modelcontextprotocol.io) server that exposes 
 It ships with a sample ice cream packaging plant dataset (three machines, three days of hourly production, scheduled downtime events, and a couple of injected anomalies) so it works out of the box. Point it at your own JSON data via an environment variable to use it on real workloads.
 
 ```
+npx operational-data-mcp
+```
+
+That's a working MCP server on stdio, no install step. Run on its own it sits
+silent waiting for a client, which is correct behavior for stdio transport.
+
+To see what it actually does without wiring up a client first:
+
+```
 git clone https://github.com/leemarcum/operational-data-mcp
 cd operational-data-mcp && npm install && npm run demo
 ```
 
 `npm run demo` starts the server, calls every tool over stdio, and prints exactly
 what an MCP client receives — throughput attainment per machine, statistical
-outliers in the hourly counts, and the downtime events behind them. It's the
-fastest way to see what this does without wiring up a client first.
-
-`npm start` runs the server proper, on stdio, waiting for a client. That's the
-mode Claude Desktop uses; run on its own it will sit silent, which is correct.
+outliers in the hourly counts, and the downtime events behind them.
 
 The rest of this README explains why it exists, how to wire it into Claude Desktop, what each tool does, and how to extend it for your own plant or operational system.
-
-> **Note on the npm package.** The version currently published to npm as
-> `operational-data-mcp@1.0.0` is an early build that predates this source and
-> is missing its `bin` entry, so `npx operational-data-mcp` does not work. Run
-> from source until a corrected release is published.
 
 ---
 
