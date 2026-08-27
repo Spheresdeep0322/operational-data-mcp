@@ -10,7 +10,7 @@
  * useful immediately. Point it at your own JSON data via the
  * OPDATA_DATA_DIR environment variable.
  *
- *   Author: Lee Marcum <leehmarcum416@gmail.com>
+ *   Author: Lee Hunter Marcum <leehmarcum416@gmail.com>
  *   License: MIT
  */
 

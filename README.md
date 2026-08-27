@@ -6,10 +6,18 @@ It ships with a sample ice cream packaging plant dataset (three machines, three 
 
 ```
 git clone https://github.com/leemarcum/operational-data-mcp
-cd operational-data-mcp && npm install && node src/index.js
+cd operational-data-mcp && npm install && npm run demo
 ```
 
-That's a working MCP server. The rest of this README explains why it exists, how to wire it into Claude Desktop, what each tool does, and how to extend it for your own plant or operational system.
+`npm run demo` starts the server, calls every tool over stdio, and prints exactly
+what an MCP client receives — throughput attainment per machine, statistical
+outliers in the hourly counts, and the downtime events behind them. It's the
+fastest way to see what this does without wiring up a client first.
+
+`npm start` runs the server proper, on stdio, waiting for a client. That's the
+mode Claude Desktop uses; run on its own it will sit silent, which is correct.
+
+The rest of this README explains why it exists, how to wire it into Claude Desktop, what each tool does, and how to extend it for your own plant or operational system.
 
 > **Note on the npm package.** The version currently published to npm as
 > `operational-data-mcp@1.0.0` is an early build that predates this source and
@@ -168,7 +176,7 @@ I spent fifteen years working in industrial automation — robotics, controls, p
 
 The cleanest production version of that pattern was at an ice cream plant where I networked previously-isolated lines together for real-time downtime and throughput visibility. The bundled dataset is a sanitized echo of what that data looked like.
 
-— Lee Marcum
+— Lee Hunter Marcum
 [github.com/leemarcum](https://github.com/leemarcum)
 
 ---
