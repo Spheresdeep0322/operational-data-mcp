@@ -1,6 +1,6 @@
 {
   "name": "operational-data-mcp",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "description": "MCP server for real-time operational data visibility across industrial systems",
   "type": "module",
   "main": "src/index.js",

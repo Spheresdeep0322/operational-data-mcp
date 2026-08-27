@@ -21,7 +21,7 @@ import { loadDataset } from "./store.js";
 import { registerTools } from "./tools.js";
 
 const SERVER_NAME = "operational-data-mcp";
-const SERVER_VERSION = "0.1.0";
+const SERVER_VERSION = "1.1.0";
 
 async function main() {
   const dataset = await loadDataset(process.env.OPDATA_DATA_DIR);

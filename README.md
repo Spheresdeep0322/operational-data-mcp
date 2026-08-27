@@ -5,10 +5,16 @@ A [Model Context Protocol](https://modelcontextprotocol.io) server that exposes 
 It ships with a sample ice cream packaging plant dataset (three machines, three days of hourly production, scheduled downtime events, and a couple of injected anomalies) so it works out of the box. Point it at your own JSON data via an environment variable to use it on real workloads.
 
 ```
-npx operational-data-mcp
+git clone https://github.com/leemarcum/operational-data-mcp
+cd operational-data-mcp && npm install && node src/index.js
 ```
 
 That's a working MCP server. The rest of this README explains why it exists, how to wire it into Claude Desktop, what each tool does, and how to extend it for your own plant or operational system.
+
+> **Note on the npm package.** The version currently published to npm as
+> `operational-data-mcp@1.0.0` is an early build that predates this source and
+> is missing its `bin` entry, so `npx operational-data-mcp` does not work. Run
+> from source until a corrected release is published.
 
 ---
 
